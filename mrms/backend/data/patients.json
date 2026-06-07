@@ -1,0 +1,62 @@
+[
+  {
+    "id": "p1",
+    "firstName": "Elena",
+    "lastName": "Sorokina",
+    "dob": "1985-03-22",
+    "gender": "Female",
+    "email": "e.sorokina@email.com",
+    "phone": "+998 91 111 2233",
+    "address": "12 Amir Temur Street, Tashkent",
+    "doctorId": "d1",
+    "createdAt": "2024-03-05T09:00:00.000Z"
+  },
+  {
+    "id": "p2",
+    "firstName": "Bobur",
+    "lastName": "Yusupov",
+    "dob": "1972-07-14",
+    "gender": "Male",
+    "email": "b.yusupov@email.com",
+    "phone": "+998 91 222 3344",
+    "address": "45 Navoi Avenue, Tashkent",
+    "doctorId": "d2",
+    "createdAt": "2024-03-10T09:00:00.000Z"
+  },
+  {
+    "id": "p3",
+    "firstName": "Sarah",
+    "lastName": "Mitchell",
+    "dob": "1990-11-05",
+    "gender": "Female",
+    "email": "s.mitchell@email.com",
+    "phone": "+998 91 333 4455",
+    "address": "8 Mustaqillik Square, Tashkent",
+    "doctorId": "d3",
+    "createdAt": "2024-04-01T09:00:00.000Z"
+  },
+  {
+    "id": "p4",
+    "firstName": "Jasur",
+    "lastName": "Mirzayev",
+    "dob": "1965-01-30",
+    "gender": "Male",
+    "email": "j.mirzayev@email.com",
+    "phone": "+998 91 444 5566",
+    "address": "77 Chilanzar District, Tashkent",
+    "doctorId": "d1",
+    "createdAt": "2024-04-15T09:00:00.000Z"
+  },
+  {
+    "id": "p5",
+    "firstName": "Nilufar",
+    "lastName": "Rashidova",
+    "dob": "2000-06-18",
+    "gender": "Female",
+    "email": "n.rashidova@email.com",
+    "phone": "+998 91 555 6677",
+    "address": "3 Yunusabad District, Tashkent",
+    "doctorId": "d4",
+    "createdAt": "2024-05-01T09:00:00.000Z"
+  }
+]

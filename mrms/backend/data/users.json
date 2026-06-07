@@ -1,0 +1,24 @@
+[
+  {
+    "id": "u1",
+    "name": "Admin User",
+    "email": "admin@caretrack.com",
+    "password": "$2a$10$jRH75jeMXhLwnkrPgRUGXeIc5D2BkBSum7RjD2QTdqft2uNBalqCW",
+    "role": "admin"
+  },
+  {
+    "id": "u2",
+    "name": "Dr. Sarah Clinician",
+    "email": "clinician@caretrack.com",
+    "password": "$2a$10$vjJ6Sg1l.kE2cXEQyslZs.MkSav6h.n.4WFXT6qxTk.uw8YRFbEKa",
+    "role": "clinician"
+  }
+,
+  {
+    "id": "u3",
+    "name": "Receptionist User",
+    "email": "receptionist@caretrack.com",
+    "password": "$2a$10$/8jaklX16P9yLTFLTUg46eK9DeP1uehANoDqtlGOTfAlLpSJeWZvS",
+    "role": "receptionist"
+  }
+]

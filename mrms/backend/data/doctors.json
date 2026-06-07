@@ -1,0 +1,47 @@
+[
+  {
+    "id": "d1",
+    "name": "Dr. James Whitfield",
+    "specialty": "Cardiology",
+    "department": "Cardiology",
+    "email": "j.whitfield@caretrack.com",
+    "phone": "+998 90 123 4567",
+    "createdAt": "2024-01-10T08:00:00.000Z"
+  },
+  {
+    "id": "d2",
+    "name": "Dr. Aisha Karimova",
+    "specialty": "Neurology",
+    "department": "Neurology",
+    "email": "a.karimova@caretrack.com",
+    "phone": "+998 90 234 5678",
+    "createdAt": "2024-01-12T08:00:00.000Z"
+  },
+  {
+    "id": "d3",
+    "name": "Dr. Marcus Trent",
+    "specialty": "General Practice",
+    "department": "General Practice",
+    "email": "m.trent@caretrack.com",
+    "phone": "+998 90 345 6789",
+    "createdAt": "2024-02-01T08:00:00.000Z"
+  },
+  {
+    "id": "d4",
+    "name": "Dr. Priya Nair",
+    "specialty": "Dermatology",
+    "department": "Dermatology",
+    "email": "p.nair@caretrack.com",
+    "phone": "+998 90 456 7890",
+    "createdAt": "2024-02-15T08:00:00.000Z"
+  },
+  {
+    "id": "d5",
+    "name": "Dr. Olim Nazarov",
+    "specialty": "Orthopaedics",
+    "department": "Orthopaedics",
+    "email": "o.nazarov@caretrack.com",
+    "phone": "+998 90 567 8901",
+    "createdAt": "2024-03-01T08:00:00.000Z"
+  }
+]

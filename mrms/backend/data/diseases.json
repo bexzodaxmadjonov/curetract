@@ -1,0 +1,56 @@
+[
+  {
+    "id": "dis1",
+    "patientId": "p1",
+    "icdCode": "I10",
+    "description": "Essential (primary) hypertension",
+    "severity": "Moderate",
+    "notes": "Patient on Amlodipine 5mg daily. Blood pressure monitoring every 2 weeks.",
+    "diagnosedAt": "2024-03-06T10:00:00.000Z"
+  },
+  {
+    "id": "dis2",
+    "patientId": "p1",
+    "icdCode": "E11",
+    "description": "Type 2 diabetes mellitus",
+    "severity": "Mild",
+    "notes": "HbA1c within acceptable range. Diet control advised.",
+    "diagnosedAt": "2024-03-06T10:30:00.000Z"
+  },
+  {
+    "id": "dis3",
+    "patientId": "p2",
+    "icdCode": "G43",
+    "description": "Migraine",
+    "severity": "Moderate",
+    "notes": "Recurrent episodic migraine with aura. Sumatriptan prescribed.",
+    "diagnosedAt": "2024-03-11T11:00:00.000Z"
+  },
+  {
+    "id": "dis4",
+    "patientId": "p3",
+    "icdCode": "J06.9",
+    "description": "Acute upper respiratory infection, unspecified",
+    "severity": "Mild",
+    "notes": "Symptomatic treatment. Rest and hydration advised. Follow-up in 5 days.",
+    "diagnosedAt": "2024-04-02T09:00:00.000Z"
+  },
+  {
+    "id": "dis5",
+    "patientId": "p4",
+    "icdCode": "I25.1",
+    "description": "Atherosclerotic heart disease of native coronary artery",
+    "severity": "Severe",
+    "notes": "Referred for stress ECG. Aspirin and statin therapy initiated.",
+    "diagnosedAt": "2024-04-16T14:00:00.000Z"
+  },
+  {
+    "id": "dis6",
+    "patientId": "p5",
+    "icdCode": "L30.9",
+    "description": "Dermatitis, unspecified",
+    "severity": "Mild",
+    "notes": "Topical corticosteroid cream prescribed. Avoid known allergens.",
+    "diagnosedAt": "2024-05-02T10:00:00.000Z"
+  }
+]
